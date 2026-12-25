@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Cahier des charges : document de travail personnel, gardé en local
+/BE_Table_de_mixage_LLM.pdf
