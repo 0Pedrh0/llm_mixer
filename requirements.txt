@@ -5,3 +5,4 @@ transformers==5.27.1
 ipykernel==7.4.0
 scikit-learn==1.8.0
 matplotlib==3.10.8
+pytest==9.2.0
